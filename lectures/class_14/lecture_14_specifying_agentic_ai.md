@@ -4,7 +4,7 @@
 | :--- | :--- | :--- | :--- |
 | **Phase 4:** Agentic Systems, Synthesis & Capstone | **Module 14:** Specifying Agentic AI & Adaptive CodeFlow Case Study | **Lecture 14:** Specifying Agentic AI, Claude Code Harness Controls, and Empirical Failure Analysis | Week 14 (Wed, December 9, 2026) |
 
-> **Grounding & Deck Hygiene Note:** Converted faithfully from Patrick Stingley's committed `CIS_890_Class - 14b.pptx` (42 slides). Original slide text is preserved verbatim; screenshot-only slides are explicitly marked `[SCREENSHOT IN PPTX]`. **Deck typos to fix in `.pptx`:** (1) All slide footers still read `CIS 890 / Class 10 / Patrick Stingley` instead of `Class 14`; (2) Slides 3–42 all carry the slide number prefix `03 Class 14`; (3) Slides 11–15 read `Bundles Skills` instead of `Bundled Skills`; (4) Slide 19 contains `"forat"` -> `"format"`; (5) Slide 39 contains masked profanity (`"Are you ******* kidding me?"`)—confirm classroom retention vs. softening.
+> **Grounding note:** Slides 1–41 were documented from `CIS_890_Class - 14b.pptx` (the original 42-slide case study). The canonical presentation is now `CIS_890_Class - 14_final.pptx` (47 slides). This companion Markdown retains the historical case study, includes instructor guidance for the review-gate decision, summarizes the added Doxygen material, and reflects the revised semester-project slide. The Doxygen summaries are not a verbatim slide transcription; screenshot-only evidence remains marked `[SCREENSHOT IN PPTX]`.
 
 ---
 
@@ -249,12 +249,13 @@ Show how an engineer catches requirement omission before coding starts. Even wit
 ### CIS 890 - Lecture 14 — Design Decisions
 * **Skill scope:** Each language skill will analyze/visualize the new language and build a library of skills for new languages.
 * **Skill registration:** Just write the `.md` file and trust Claude Code auto-discovers it.
-* **Review gate:** Should generated skills be reviewed? **No.**
+* **Review gate (historical experiment):** Should generated skills be reviewed? **No**, as recorded in the original Adaptive CodeFlow demonstration.
+* **Engineering clarification:** This experimental decision is not a recommendation to bypass security controls. For production or security-sensitive systems, specify appropriate review and approval requirements for generated and downloaded skills before activation or use, taking account of their permissions, provenance, and potential behavior.
 * **Persistence:** Live in the project `.claude/skills/` directory? **Yes.**
 * **Approach:** Follow Claude's instinct (skills as reusable analysis instructions for Claude Code, not executable code).
 
 **Speaker Notes:**
-Pause for a critical systems-engineering discussion: contrast `Review gate: No` here with Slide 11's malware/security warning. Ask students: in a production or security-sensitive system, what risks arise if an agent writes unreviewed `.claude/skills/*.md` files and immediately executes them?
+Distinguish the historical experiment from production requirements. Slide 11 warns about untrusted downloaded skills; generated project-local instructions also carry risk because they can influence an agent's tool use. Ask students to specify when an approval gate is required, who approves, what evidence is reviewed, and how activation is prevented until approval. Do not imply that a Markdown file is harmless merely because it is not itself executable code.
 
 ---
 
@@ -520,10 +521,33 @@ Close the case study by synthesizing what made the system finally work: refusing
 
 ---
 
-## Slide 42: Semester Project — Agentic Research Agent
+## Slides 42–46: Doxygen — Documentation and Code Sharing
+
+The final presentation adds five slides on Doxygen and code sharing. Instructor guidance (summary, not a verbatim transcription):
+
+* Use generated documentation and diagrams to make software interfaces, relationships, and dependencies visible.
+* Review class diagrams and inheritance relationships alongside the specification.
+* Discuss source documentation conventions and coding standards that make reusable components easier to understand and maintain.
+* Connect code sharing to reuse of well-specified and verified components. Reuse should include the applicable assumptions, guarantees, constraints, and evidence; generated documentation alone is not a proof of correctness.
+
+---
+
+## Slide 47: Semester Project — Agentic Research Agent
 ### CIS 890 - Lecture 14 — Capstone Assignment
-* **Your Turn!**
-* Create the Specification (`SPEC.md` + architectural contracts + deterministic verification checks) for an **agentic research agent, like Perplexity**.
+
+Create the specification for an agentic research agent, like Perplexity.
+
+**Include:**
+* Functional and nonfunctional requirements.
+* System boundaries and component interfaces.
+* Agent workflow, termination conditions and resource limits.
+* Information accuracy, source citations and security requirements.
+* Acceptance criteria and verification methods.
+
+**Deliverables:**
+* A comprehensive software specification (`SPEC.md`) from which an AI agent can build a working application, subject to the instructor's build check.
+* A two-page prose description of the project.
+* A description of the verification methods selected, why they were selected, and their results.
 
 **Speaker Notes:**
-Assign the capstone specification project and explicitly anchor it to everything learned across Weeks 1–14: before letting any coding agent write code, students must specify system boundaries, ReAct step/cost caps, JSON schemas between retrieval and synthesis components, citation-grounding invariants (preventing hallucinated links/claims), untrusted web-input prompt-injection defenses, and automated CI verification checks.
+The specification is the primary deliverable. A successful agent-assisted build provides evidence of whether it is sufficiently complete and precise, rather than turning the assignment into a conventional software development project. Require students to justify verification choices in light of requirements, costs, and risks. Specify architectural contracts, ReAct step and cost limits, data schemas at component boundaries, citation grounding, untrusted-input defenses, and relevant deterministic checks where appropriate. Do not require every verification tool indiscriminately.
