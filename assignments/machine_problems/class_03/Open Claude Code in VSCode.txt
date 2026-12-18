@@ -1,0 +1,96 @@
+Open Claude Code in VSCode
+
+In Claude Code's panel enter the following instructions:
+/opsx:propose Reverse engineer the existing automated Technical Reference Model (TRM) programs into maintenance documentation.
+
+This is a documentation-only change. Do not modify or execute the Python programs or batch file, and do not modify any workbooks.
+
+Read every .py and .bat file in this workspace. Verify TRM.bat is readable and nonempty. Identify referenced programs or input files that are missing, including whether TRM.py is required.
+
+Create a proposal, specifications, and documentation tasks covering:
+1. A root SPEC.md describing the complete workflow.
+2. OpenSpec capability specifications covering environment preparation, inventory processing, workbook updates, Technology Business Management (TBM) updates, blank-field detection, and AI lookup integration, where supported by the code.
+3. README.md with setup, dependencies, execution order, inputs, outputs, and recovery instructions.
+4. AGENTS.md pointing future maintainers to the specifications.
+5. KNOWN_ISSUES.md documenting discrepancies and uncertainties.
+
+Document actual implemented behavior with source file and function references. Clearly distinguish implemented behavior, intended requirements, and unverified assumptions. Include requirement scenarios and verification criteria.
+
+Intended requirements to check against the code:
+- Preserve product versions as text, including trailing zeros such as "1.20".
+- Keep TRM Index columns A and B aligned.
+- Preserve workbook charts, formatting, and existing workbook features.
+- Refresh the existing Install Base PivotTable after rebuilding the TRM.
+- Preserve existing researched values when integrating AI lookup results.
+
+Do not claim these requirements are satisfied without evidence. Do not invent missing workflow steps. Stop after creating the proposal and specifications so I can review them before generating the final documentation.
+
+
+Yes
+Yes - save proposal.md
+Yes - Permissions
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+
+Paste this into the window:
+/opsx:apply document-trm-maintenance
+
+Complete the documentation tasks to create SPEC.md, README.md, AGENTS.md, and KNOWN_ISSUES.md in the project root.
+
+Keep this documentation-only. Do not execute or modify TRM programs, CSVs, or workbooks, and do not fix the discrepancies. Keep implemented behavior, intended requirements, and unverified risks clearly distinguished.
+
+Check source references and document links, run strict OpenSpec validation, and report the files created and any remaining tasks. Do not archive yet.
+
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+
+Paste this in
+Archive document-trm-maintenance using the installed OpenSpec archive workflow, including syncing all six capability specifications into openspec/specs/.
+
+Update SPEC.md, README.md, AGENTS.md, and KNOWN_ISSUES.md so capability links point to openspec/specs/ and historical change links point to the actual archive location.
+
+Check links and heading anchors, validate the canonical specifications strictly, and report the archive path and results.
+
+Keep this documentation-only. Do not execute or modify TRM programs, CSVs, or workbooks. Preserve all unresolved issues and unverified risks.
+
+Yes
+Yes
+Yes
+Yes
+Yes
+Yes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,141 @@
+Building from SPEC.md
+File Cloe Folder
+
+I created a new folder in \CIS 890 - System Specification
+named TicTacToe_from_SPEC.md
+
+Then I copied the spec.md file from \OpenSpec-TicTacToe\openspec\specs\game\tictactoe\ directory into the new directory (CIS 890 - System Specification\TicTacToe_from_SPEC.md)
+
+They show up in VSCode
+
+OPen a Terminal window with <CTRL><Shift><`>
+
+Right click on spec.md and rename it SPEC.md
+
+Paste the following in the Claude Code box:
+Read SPEC.md in this project directory.
+
+Treat SPEC.md as the authoritative software specification.
+
+Implement the complete Tic-Tac-Toe application described in SPEC.md.
+
+Requirements:
+- Do not modify SPEC.md.
+- Create the Python source code needed to implement the specification.
+- Create automated tests that verify the requirements in SPEC.md.
+- Create a README.md explaining how to run and test the program.
+- Run the tests when implementation is complete.
+- If any requirement in SPEC.md is ambiguous or cannot be implemented, stop and tell me rather than silently changing the specification.
+
+Keep all generated files inside this project directory.
+
+Skip
+
+Then tell Claude:
+\Do not read any files or directories outside the current project folder.
+
+Use only SPEC.md in this folder as the source of requirements.
+
+Continue implementing the Tic-Tac-Toe application from SPEC.md.
+
+click Skip, send Claude this stronger instruction:
+Do not inspect, list, search, or read any directory outside:
+
+C:\Users\cover\Education\KSU\CIS 890 - System Specification\TicTacToe_from_SPEC.md
+
+Do not request access to the parent directory again.
+
+Use only SPEC.md and files created inside this project directory.
+
+Continue implementation and testing from here.
+
+That should keep the experiment isolated.
+
+Allow
+Allow in this Session
+Allow in this Session
+Allow
+Allow
+Skip
+
+then tell Claude:
+Do not install anything into the global Python installation.
+
+Use the project's virtual environment at:
+
+.\.venv\Scripts\python.exe
+
+Install pytest only into that virtual environment, then run:
+
+.\.venv\Scripts\python.exe -m pytest test_tictactoe.py -v
+
+That keeps the experiment clean and isolated.
+
+Allow
+Allow
+Allow
+In the terminal at the bottom, type:
+.\.venv\Scripts\python.exe .\tictactoe.py
+
+Works erfectly!  No re-formatting required
+Save it!
+
+Click the Source Control icon on the left.
+If Git is not initialized yet, click Initialize Repository.
+Create a .gitignore with these contents:
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+File Save
+
+1. Move your mouse over the word Changes.
+2. A small + should appear on the right side of that heading.
+3. Click that +.
+That will stage all 5 files at once:
+- .gitignore
+- README.md
+- SPEC.md
+- test_tictactoe.py
+- tictactoe.py
+After that, the section should change from Changes to Staged Changes.
+Then enter this in the commit message box (right above those files)
+Click Commit
+
+So the next step is simply:
+1. Click Publish Branch
+2. Choose your GitHub account if prompted
+3. Select Publish to GitHub public repository
+4. Name it something like:TicTacToe-from-SPEC
+
+
+Let's see the repo:
+Open the Terminal.
+Run:git remote get-url origin
+
+
+It will print the GitHub URL for the repo.
+Copy that URL into Chrome, or Ctrl+click it in the terminal if VS Code makes it clickable.
+
+Note that the other repository had extra folders because OpenSpec generated a whole workflow structure around the project, such as:
+.claude/
+openspec/
+openspec/changes/archive/
+openspec/specs/
+
+Since both versions are now in GitHub, we can compare them in two useful ways:
+- Project structure diff — what files/folders each workflow created
+- Implementation diff — compare tictactoe.py, tests, README, and the spec itself
+The cleanest comparison would be:
+OpenSpec-TicTacToe
+vs.
+TicTacToe_from_SPEC.md
+
+
+
+
+
+
+
+
