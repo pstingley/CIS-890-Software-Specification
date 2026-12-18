@@ -1,3 +1,3 @@
 # Class 15
 
-Final class presentation will be placed in this directory.
+[Final class presentation](CIS_890_Class%20-%2015%20Final.pptx)
