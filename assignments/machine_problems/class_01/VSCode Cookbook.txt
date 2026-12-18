@@ -1,0 +1,17 @@
+VSCode Cookbook
+  
+   
+git clone repository  
+Open VS Code
+	File → Open Folder (Start where you cloned the repo and drill down to the project)
+Open PROJECT directory
+Terminal → New Terminal (On the top under the ... )
+python -m venv .venv
+Activate .venv  (Rather than change your Windows security policy, we can avoid PowerShell scripts entirely.  Type: cmd /k .venv\Scripts\activate.bat  for some reason that works.)   
+pip install -r requirements-dev.txt  (There was a requirements-dev.txt in the repo)  
+Run automated tests   
+pytest
+Establish known-good baseline   
+Run application   
+python main.py   
+Manually verify application

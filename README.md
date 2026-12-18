@@ -1,257 +1,48 @@
-<!--
-yaml_schema_version: "2.2"
-document_version: "2.9"
-document_last_updated_date: "2026-12-15"
-doctument_last_updated_time: "21:56:54 CST"
--->
+# CIS 890 — Software Specification in the Age of Agentic Software Engineering
 
-<br>
+Kansas State University | Fall 2026 independent study course-development package
 
-<div align="center">
- <strong>🏫 Active Course Repositories:</strong> &nbsp;
- 🏗️ <a href="https://github.com/kddresearch/course-architecture-base">Architecture Base</a> &nbsp;|&nbsp;
- 🤖 CIS 530/730 &nbsp;|&nbsp;
- 📊 <a href="https://github.com/kddresearch/cis531-731-2026_fall">CIS 531/731</a> &nbsp;|&nbsp;
- 📈 CIS 732 &nbsp;|&nbsp;
- 🎨 <a href="https://github.com/kddresearch/cis536-736-2026_fall">CIS 536/736</a> &nbsp;|&nbsp;
- 👁️ CIS 798 X &nbsp;|&nbsp;
- 🧠 CIS 830
-</div>
+**Course developer:** Patrick Stingley. **Faculty advisor:** William H. Hsu.
 
----
+## Course overview
 
-<h1 align="center">🗃️ Template Repository for KDD Lab Courses 📚</h1>
+A specification-centered course for systems analysts and engineers, connecting requirements, specification, analysis, implementation, specification-derived testing, and traceability. The agentic Software Factory supplies a working development environment and demonstrates AI-team orchestration; formal methods are applied selectively according to the assurance needs of each specification.
 
----
+## Syllabus and subject map
 
-<div align="center">
- <h1>🧪 {{COURSE_NUMBER}} - {{COURSE_TITLE}}</h1>
- <p>
- <strong>Semester:</strong> {{SEMESTER}} | <strong>Principal Investigator / Instructor:</strong> William H. Hsu, Ph.D.<br>
- <strong>Status:</strong> {{ACTIVE / ARCHIVED}} | <strong>Canvas LMS:</strong> <a href="{{CANVAS_URL}}">Closed SSO Portal</a>
- </p>
-</div>
+- [CIS_890_Software_Specification_Syllabus_Final_2026_12_18.docx](admin/syllabus/CIS_890_Software_Specification_Syllabus_Final_2026_12_18.docx)
+- [CIS_890_Semester_Subject_Map_2026_12_16_2026.xlsx](admin/syllabus/CIS_890_Semester_Subject_Map_2026_12_16_2026.xlsx)
 
-<hr>
+## Classes
 
-## 📖 Overview
+| Class | Slides | Lecture notes and activities |
+| --- | --- | --- |
+| 1 | [Week_1_Software_Specification_Final.pptx](slides/class_01/Week_1_Software_Specification_Final.pptx)<br>[CIS_890_Class_1_Syllabus_Requirements_10_27_2026.pptx](slides/class_01/CIS_890_Class_1_Syllabus_Requirements_10_27_2026.pptx) | [VSCode Cookbook.txt](assignments/machine_problems/class_01/VSCode%20Cookbook.txt)<br>[lecture_01_requirements_elicitation.md](lectures/class_01/lecture_01_requirements_elicitation.md) |
+| 2 | [Week_2_Specifications_and_Agents.pptx](slides/class_02/Week_2_Specifications_and_Agents.pptx) | [SDD.docx](assignments/machine_problems/class_02/SDD.docx)<br>[Specification_Defined_Development.md](assignments/machine_problems/class_02/Specification_Defined_Development.md)<br>[lecture_02_specifications_and_agents.md](lectures/class_02/lecture_02_specifications_and_agents.md) |
+| 3 | [Week_3_Agent_Setup_and_Specification_Toolkit_10_12_2026.pptx](slides/class_03/Week_3_Agent_Setup_and_Specification_Toolkit_10_12_2026.pptx) | [lecture_03_building_blocks_and_flowcharter.md](lectures/class_03/lecture_03_building_blocks_and_flowcharter.md)<br>[OpenSpec.txt](assignments/machine_problems/class_03/OpenSpec.txt) |
+| 4 | [Week_4_ReAct_Priorities_and_Toolkit_v2_10_12_2026.pptx](slides/class_04/Week_4_ReAct_Priorities_and_Toolkit_v2_10_12_2026.pptx) | [tictactoe_codeflow.html](assignments/machine_problems/class_04/tictactoe_codeflow.html)<br>[User Star.svg](assignments/machine_problems/class_04/User%20Star.svg)<br>[Flowcharter by Spec.docx](assignments/machine_problems/class_04/Flowcharter%20by%20Spec.docx) |
+| 5 | [Week_5_ConOps_Requirements_and_Toolkit_10_12_2026.pptx](slides/class_05/Week_5_ConOps_Requirements_and_Toolkit_10_12_2026.pptx) | — |
+| 6 | [Week_6_Mathematical_Models_and_Toolkit_10_12_2026.pptx](slides/class_06/Week_6_Mathematical_Models_and_Toolkit_10_12_2026.pptx) | — |
+| 7 | [CIS_890_Class_7_APIs_Contracts_10_27_2026.pptx](slides/class_07/CIS_890_Class_7_APIs_Contracts_10_27_2026.pptx) | [CIS_890_Class_7_Instructor_Notes_Expanded.docx](lectures/class_07/CIS_890_Class_7_Instructor_Notes_Expanded.docx) |
+| 8 | [CIS_890_Class_8_Alloy_Relational_Analysis.pptx](slides/class_08/CIS_890_Class_8_Alloy_Relational_Analysis.pptx) | [CIS_890_Class_8_Instructor_Notes.docx](lectures/class_08/CIS_890_Class_8_Instructor_Notes.docx)<br>[CIS_890_Class_8_Instructor_Notes_Expanded.docx](lectures/class_08/CIS_890_Class_8_Instructor_Notes_Expanded.docx) |
+| 9 | [CIS_890_Class_9_Revised_Software_Factory_Toolkit_11_3_2026.pptx](slides/class_09/CIS_890_Class_9_Revised_Software_Factory_Toolkit_11_3_2026.pptx) | [CIS_890_Class_9_Revised_Instructor_Notes_11_3_2026.docx](lectures/class_09/CIS_890_Class_9_Revised_Instructor_Notes_11_3_2026.docx)<br>[CIS890_Docker_OpenSpec_Kiro_Cookbook.md](assignments/machine_problems/class_09/CIS890_Docker_OpenSpec_Kiro_Cookbook.md)<br>[CIS_890_Class_9_Revised_Expanded_Instructor_Notes_11_3_2026.docx](lectures/class_09/CIS_890_Class_9_Revised_Expanded_Instructor_Notes_11_3_2026.docx) |
+| 10 | [CIS_890_Class_10_Temporal_Specifications_11_13_2026.pptx](slides/class_10/CIS_890_Class_10_Temporal_Specifications_11_13_2026.pptx) | [CIS_890_Class_10_Expanded_Instructor_Notes_11_13_2026.docx](lectures/class_10/CIS_890_Class_10_Expanded_Instructor_Notes_11_13_2026.docx) |
+| 11 | [CIS_890_Class_11_Model_Code_Acceptance_Rust_11_18_2026.pptx](slides/class_11/CIS_890_Class_11_Model_Code_Acceptance_Rust_11_18_2026.pptx) | [CIS_890_Class_11_Expanded_Instructor_Notes_11_18_2026.docx](lectures/class_11/CIS_890_Class_11_Expanded_Instructor_Notes_11_18_2026.docx) |
+| 12 | [CIS_890_Class_12.pptx](slides/class_12/CIS_890_Class_12.pptx) | [CIS_890_Class_12_Expanded_Instructor_Notes.docx](lectures/class_12/CIS_890_Class_12_Expanded_Instructor_Notes.docx)<br>[rsa_big_o_demo.py](assignments/machine_problems/class_12/rsa_big_o_demo.py)<br>[CIS_890_Class_12_Instructor_Notes.docx](lectures/class_12/CIS_890_Class_12_Instructor_Notes.docx) |
+| 13 | [CIS_890_Class_13.pptx](slides/class_13/CIS_890_Class_13.pptx) | [CIS_890_Class_13_Expanded_Instructor_Notes.docx](lectures/class_13/CIS_890_Class_13_Expanded_Instructor_Notes.docx)<br>[CIS_890_Class_13_Instructor_Notes.docx](lectures/class_13/CIS_890_Class_13_Instructor_Notes.docx) |
+| 14 | [CIS_890_Class - 14b.pptx](slides/class_14/CIS_890_Class%20-%2014b.pptx) | [CIS_890_Class_14_Expanded_Instructor_Notes.docx](lectures/class_14/CIS_890_Class_14_Expanded_Instructor_Notes.docx)<br>[lecture_14_specifying_agentic_ai.md](lectures/class_14/lecture_14_specifying_agentic_ai.md)<br>[CIS_890_Class_14_Instructor_Notes.docx](lectures/class_14/CIS_890_Class_14_Instructor_Notes.docx)<br>[spec.md](assignments/machine_problems/class_14/spec.md) |
+| 15 | Pending transfer | — |
 
-{{COURSE_DESCRIPTION}}
+## Software Factory
 
-> **⚠️ Single Source of Truth (SSOT) Notice**
-> This repository is the designated SSOT for all public-facing course materials, assignments, and infrastructure. While grades and closed discussions occur in the Canvas SSO environment, all operational state, Machine Problems (MPs), codebases, and structural rubrics MUST be committed here before being mirrored. A non-paywalled HTML mirror of Canvas content is derived from this repository.
+- [Basic container — main branch](https://github.com/pstingley/Agentic-SDD-Software-Factory/tree/main)
+- [Advanced container — advanced branch](https://github.com/pstingley/Agentic-SDD-Software-Factory/tree/advanced)
+- [BMAD Visualizer build and operating guide](https://github.com/pstingley/Agentic-SDD-Software-Factory/blob/advanced/BMAD-VISUALIZER.md)
+- [Course container information](term_project/docker/README.md)
 
-<hr>
+## Course evaluation
 
-## 🗂️ Repository Structure
+- [agentic_systems_alignment_template.md](rubrics/agentic_systems_alignment_template.md)
+- [agentic_systems_alignment_evaluation_2026_12_09.md](rubrics/agentic_systems_alignment_evaluation_2026_12_09.md)
 
-| Directory / File | Description |
-| :--- | :--- |
-| [`.github/`](.github/) | CI/CD workflows and sync configurations (e.g., `sync_architecture_template.yml`). |
-| [`admin/`](admin/) | Course policies and syllabus resources. |
-| [`assignments/`](assignments/) | Problem sets (PSs), machine problems (MPs), project milestones, and labs. |
-| [`exams_quizzes/`](exams_quizzes/) | Quizzes, exams, and other assessments **that are *taken*, not submitted.** |
-| [`lectures/`](lectures/) | Core lecture materials and related assets. |
-| [`modules/`](modules/) | Weekly/topic-based module directories (`module_00` to `module_13`). |
-| [`phases/`](phases/) | High-level course progression phase wrappers (`phase_01` to `phase_05`). |
-| [`platforms/`](platforms/) | Platform-specific configurations and assets (Canvas, Gemini, Piazza). |
-| [`reading_materials/`](reading_materials/) | Assigned papers, texts, and supplementary reading. |
-| [`slides/`](slides/) | Slide decks and archived presentations. |
-| [`templates/`](templates/) | HTML and Markdown templates for Canvas and other learning management systems. |
-| [`term_project/`](term_project/) | Rubrics, sprint specs, and `docker` compute configs for the term project. |
-| [`README.md`](README.md) | This file. |
-
-<hr>
-
-## 🚀 Quick Start & Execution
-
-**1. Prerequisites**
-* {{DEPENDENCY_1}}
-* {{DEPENDENCY_2}}
-
-**2. Initialization**
-```bash
-git clone {{REPO_URL}}
-cd {{REPO_NAME}}
-# Setup commands
-```
-
-## 📂 Repository Structure (Full Tree)
-
-<details>
-<summary><b>Click to expand: Course Repository Template Directory Tree</b></summary>
-
-```
-Folder PATH listing for volume OS
-Volume serial number is DC87-33C6
-C:.
-|   .gitignore
-|   LICENSE
-|   propagation_log_G.txt
-|   propagation_log_H.txt
-|   propagation_log_I.txt
-|   propagation_log_OLD.txt
-|   README.md
-|   structure_dump.txt
-|   
-+---.github
-|   \---workflows
-|           sync_architecture_template.yml
-|           
-+---admin
-|   +---policies
-|   |       .gitkeep
-|   |       
-|   \---syllabus
-|           .gitkeep
-|           
-+---assignments
-|   |   .gitkeep
-|   |   assignment_template.md
-|   |   
-|   +---homework
-|   |       .gitkeep
-|   |       
-|   +---machine_problems
-|   |       .gitkeep
-|   |       
-|   \---project_sprints
-|           .gitkeep
-|           
-+---docs
-|       .gitkeep
-|       
-+---exams_quizzes
-|       ,gitkeep
-|       
-+---lectures
-|       .gitkeep
-|       lecture_10_slide_template.md
-|       lecture_template.md
-|       README.md
-|       
-+---modules
-|   |   module_template.md
-|   |   README.md
-|   |   
-|   +---module_00
-|   |       .gitkeep
-|   |       
-|   +---module_01
-|   |       .gitkeep
-|   |       
-|   +---module_02
-|   |       .gitkeep
-|   |       
-|   +---module_03
-|   |       .gitkeep
-|   |       
-|   +---module_04
-|   |       .gitkeep
-|   |       
-|   +---module_05
-|   |       .gitkeep
-|   |       
-|   +---module_06
-|   |       .gitkeep
-|   |       
-|   +---module_07
-|   |       .gitkeep
-|   |       
-|   +---module_08
-|   |       .gitkeep
-|   |       
-|   +---module_09
-|   |       .gitkeep
-|   |       
-|   +---module_10
-|   |       .gitkeep
-|   |       
-|   +---module_11
-|   |       .gitkeep
-|   |       
-|   +---module_12
-|   |       .gitkeep
-|   |       
-|   \---module_13
-|           .gitkeep
-|           
-+---phases
-|   |   phase_template.md
-|   |   README.md
-|   |   
-|   +---phase_01
-|   |       .gitkeep
-|   |       
-|   +---phase_02
-|   |       .gitkeep
-|   |       
-|   +---phase_03
-|   |       .gitkeep
-|   |       
-|   +---phase_04
-|   |       .gitkeep
-|   |       
-|   \---phase_05
-|           .gitkeep
-|           
-+---platforms
-|   |   .gitkeep
-|   |   
-|   +---canvas
-|   |       .gitkeep
-|   |       
-|   +---gemini
-|   |       .gitkeep
-|   |       
-|   +---github
-|   |       github_intro.md
-|   |       
-|   +---moodle
-|   |       .gitkeep
-|   |       
-|   \---piazza
-|           .gitkeep
-|           
-+---reading_materials
-|       .gitkeep
-|       README.md
-|       
-+---slides
-|   |   README.md
-|   |   
-|   \---archive
-|           .gitkeep
-|           
-+---templates
-|   +---html_layouts
-|   |       golden_template.html
-|   |       golden_template_universal_assignment_index_page.html
-|   |       golden_template_universal_assignment_page.html
-|   |       golden_template_universal_grading_rubric.html
-|   |       golden_template_universal_lecture_index_page.html
-|   |       golden_template_universal_lecture_page.html
-|   |       golden_template_universal_module_index_page.html
-|   |       golden_template_universal_module_page.html
-|   |       golden_template_universal_phase_index_page.html
-|   |       golden_template_universal_phase_page.html
-|   |       golden_template_universal_syllabus.html
-|   |       golden_template_universal_term_project_proposal_page.html
-|   |       README.md
-|   |       
-|   \---repo_structures
-|           directory_README_academic_template.md
-|           modules_index_README_template.md
-|           module_README_template.md
-|           phases_index_README_template.md
-|           phase_README_template.md
-|           syllabus_README_template.md
-|           
-\---term_project
-    |   .gitkeep
-    |   
-    \---docker
-            .gitkeep
-            
-```
-</details>
+This repository is a selected public course package. Historical drafts, private advising materials, third-party course snapshots, and government-specific ancillary examples are not included. Files still awaiting transfer or verification are not represented as complete.

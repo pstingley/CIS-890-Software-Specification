@@ -1,0 +1,882 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="1188pt"
+   height="792pt"
+   id="svg120"
+   viewBox="0 0 1188 792"
+   sodipodi:docname="527ef7d9-1ebf-48db-8809-ca9edc6a7dde.vsd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs120" />
+  <sodipodi:namedview
+     id="namedview120"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="pt" />
+  <g
+     id="Layer1000">
+    <path
+       d="m 308.16,320.682 a 125.64,125.64 90 1 1 0,251.28 125.64,125.64 90 1 1 0,-251.28 z"
+       style="fill:#e8eef7;fill-rule:evenodd;stroke-width:4.08;stroke-linecap:square;stroke-linejoin:miter"
+       id="path1" />
+    <path
+       d="m 308.16,320.682 a 125.64,125.64 90 1 1 0,251.28 125.64,125.64 90 1 1 0,-251.28 z"
+       style="fill:none;stroke:#cdcdcd;stroke-width:4.08;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:24.48, 12.24, 24.48, 12.24"
+       id="path2" />
+  </g>
+  <path
+     d="M 486,635.04 308.16,446.322"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path3" />
+  <path
+     d="M 306.5143,446.4 59.384,386.7677"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path4" />
+  <path
+     d="m 288,435.6 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path5" />
+  <path
+     d="m 212.22,417.6 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path6" />
+  <path
+     d="m 161.4857,405.7714 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path7" />
+  <path
+     d="m 86.4,387.7714 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path8" />
+  <path
+     d="m 237.0857,423.2571 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path9" />
+  <path
+     d="m 262.8,429.9429 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path10" />
+  <path
+     d="m 188.46,412.38 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path11" />
+  <path
+     d="m 138.3429,399.6 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path12" />
+  <path
+     d="m 112.1143,393.9429 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path13" />
+  <path
+     d="M 306.5143,446.4 554.6732,387.282"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path14" />
+  <path
+     d="m 326.0571,436.1143 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path15" />
+  <path
+     d="m 401.76,418.5 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path16" />
+  <path
+     d="m 452.5714,406.2857 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path17" />
+  <path
+     d="m 527.6571,388.2857 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path18" />
+  <path
+     d="m 377.1,424.44 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path19" />
+  <path
+     d="m 351.2571,430.4571 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path20" />
+  <path
+     d="m 425.52,412.56 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path21" />
+  <path
+     d="m 475.7143,400.1143 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path22" />
+  <path
+     d="m 501.9429,394.4571 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path23" />
+  <path
+     d="M 132.48,633.6 306.5143,446.4"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path24" />
+  <path
+     d="m 141.66,613.26 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path25" />
+  <path
+     d="m 159.84,593.28 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path26" />
+  <path
+     d="m 178.56,573.84 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path27" />
+  <path
+     d="m 194.76,556.02 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path28" />
+  <path
+     d="m 214.74,534.96 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path29" />
+  <path
+     d="m 231.12,517.5 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path30" />
+  <path
+     d="m 247.5,500.22 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path31" />
+  <path
+     d="m 264.96,480.24 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path32" />
+  <path
+     d="m 283.68,460.8 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path33" />
+  <path
+     d="M 308.16,444.96 306.5143,187.2"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path34" />
+  <path
+     d="m 331.56,461.88 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path35" />
+  <path
+     d="m 301.68,423.36 h 14.4"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path36" />
+  <path
+     d="m 300.24,369.36 h 16.2"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path37" />
+  <path
+     d="m 301.32,397.44 h 15.12"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path38" />
+  <path
+     d="m 300.24,318.96 h 16.2"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path39" />
+  <path
+     d="m 300.24,290.16 h 16.2"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path40" />
+  <path
+     d="m 299.16,266.4 h 17.28"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path41" />
+  <path
+     d="M 299.16,239.76 H 315"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path42" />
+  <path
+     d="m 299.52,212.4 h 16.2"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path43" />
+  <path
+     d="M 298.8,187.92 H 315"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path44" />
+  <path
+     d="m 60.48,381.6 -3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path45" />
+  <path
+     d="m 126.72,630 11.52,8.64"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path46" />
+  <path
+     d="m 349.38,481.14 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path47" />
+  <path
+     d="m 369,500.94 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path48" />
+  <path
+     d="m 385.2,518.4 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path49" />
+  <path
+     d="m 401.04,536.4 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path50" />
+  <path
+     d="m 419.76,554.4 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path51" />
+  <path
+     d="m 438.3,574.74 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path52" />
+  <path
+     d="m 457.56,595.44 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path53" />
+  <path
+     d="m 475.92,614.52 -10.08,7.92"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path54" />
+  <path
+     d="M 491.58,631.08 481.5,639"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path55" />
+  <path
+     d="m 553.14,382.14 3.6,10.08"
+     style="fill:none;stroke:#000000;stroke-width:2.16;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path56" />
+  <text
+     x="551.38"
+     y="398.26001"
+     id="text56"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan56">10</tspan></text>
+  <text
+     x="527.79999"
+     y="404.73999"
+     id="text57"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan57">9</tspan></text>
+  <text
+     x="502.60001"
+     y="410.67999"
+     id="text58"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan58">8</tspan></text>
+  <text
+     x="475.95999"
+     y="416.98001"
+     id="text59"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan59">7</tspan></text>
+  <text
+     x="453.45999"
+     y="422.20001"
+     id="text60"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan60">6</tspan></text>
+  <text
+     x="426.28"
+     y="428.85999"
+     id="text61"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan61">5</tspan></text>
+  <text
+     x="401.62"
+     y="434.62"
+     id="text62"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan62">4</tspan></text>
+  <text
+     x="377.67999"
+     y="440.38"
+     id="text63"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan63">3</tspan></text>
+  <text
+     x="353.38"
+     y="445.95999"
+     id="text64"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan64">2</tspan></text>
+  <text
+     x="327.10001"
+     y="452.26001"
+     id="text65"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan65">1</tspan></text>
+  <text
+     x="313.60001"
+     y="422.56"
+     id="text66"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan66">1</tspan></text>
+  <text
+     x="313.23999"
+     y="471.51999"
+     id="text67"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan67">1</tspan></text>
+  <text
+     x="291.64001"
+     y="471.51999"
+     id="text68"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan68">1</tspan></text>
+  <text
+     x="277.23999"
+     y="449.92001"
+     id="text69"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan69">1</tspan></text>
+  <text
+     x="314.32001"
+     y="397.35999"
+     id="text70"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan70">2</tspan></text>
+  <text
+     x="251.67999"
+     y="444.88"
+     id="text71"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan71">2</tspan></text>
+  <text
+     x="274.72"
+     y="489.88"
+     id="text72"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan72">2</tspan></text>
+  <text
+     x="330.88"
+     y="490.95999"
+     id="text73"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan73">2</tspan></text>
+  <text
+     x="314.32001"
+     y="369.64001"
+     id="text74"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan74">3</tspan></text>
+  <text
+     x="226.84"
+     y="437.67999"
+     id="text75"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan75">3</tspan></text>
+  <text
+     x="257.44"
+     y="511.12"
+     id="text76"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan76">3</tspan></text>
+  <text
+     x="351.39999"
+     y="512.56"
+     id="text77"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan77">3</tspan></text>
+  <text
+     x="366.88"
+     y="529.47998"
+     id="text78"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan78">4</tspan></text>
+  <text
+     x="240.88"
+     y="528.03998"
+     id="text79"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan79">4</tspan></text>
+  <text
+     x="201.64"
+     y="432.28"
+     id="text80"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan80">4</tspan></text>
+  <text
+     x="315.39999"
+     y="343.72"
+     id="text81"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan81">4</tspan></text>
+  <text
+     x="314.67999"
+     y="319.95999"
+     id="text82"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan82">5</tspan></text>
+  <text
+     x="176.8"
+     y="426.51999"
+     id="text83"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan83">5</tspan></text>
+  <text
+     x="220"
+     y="550.71997"
+     id="text84"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan84">5</tspan></text>
+  <text
+     x="386.32001"
+     y="550.71997"
+     id="text85"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan85">5</tspan></text>
+  <text
+     x="314.32001"
+     y="291.16"
+     id="text86"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan86">6</tspan></text>
+  <text
+     x="150.88"
+     y="420.04001"
+     id="text87"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan87">6</tspan></text>
+  <text
+     x="203.08"
+     y="567.64001"
+     id="text88"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan88">6</tspan></text>
+  <text
+     x="402.16"
+     y="567.28003"
+     id="text89"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan89">6</tspan></text>
+  <text
+     x="313.95999"
+     y="268.12"
+     id="text90"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan90">7</tspan></text>
+  <text
+     x="419.79999"
+     y="586.35999"
+     id="text91"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan91">7</tspan></text>
+  <text
+     x="187.96001"
+     y="586"
+     id="text92"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan92">7</tspan></text>
+  <text
+     x="126.4"
+     y="413.92001"
+     id="text93"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan93">7</tspan></text>
+  <text
+     x="439.60001"
+     y="606.88"
+     id="text94"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan94">8</tspan></text>
+  <text
+     x="168.88"
+     y="605.44"
+     id="text95"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan95">8</tspan></text>
+  <text
+     x="100.84"
+     y="407.79999"
+     id="text96"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan96">8</tspan></text>
+  <text
+     x="312.51999"
+     y="239.67999"
+     id="text97"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan97">8</tspan></text>
+  <text
+     x="313.95999"
+     y="212.32001"
+     id="text98"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan98">9</tspan></text>
+  <text
+     x="75.639999"
+     y="402.04001"
+     id="text99"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan99">9</tspan></text>
+  <text
+     x="150.16"
+     y="625.96002"
+     id="text100"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan100">9</tspan></text>
+  <text
+     x="457.95999"
+     y="625.96002"
+     id="text101"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan101">9</tspan></text>
+  <text
+     x="472.35999"
+     y="643.96002"
+     id="text102"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan102">10</tspan></text>
+  <text
+     x="137.56"
+     y="642.88"
+     id="text103"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan103">10</tspan></text>
+  <text
+     x="50.799999"
+     y="397"
+     id="text104"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan104">10</tspan></text>
+  <text
+     x="314.32001"
+     y="187.84"
+     id="text105"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan105">10</tspan></text>
+  <text
+     x="259.79999"
+     y="175.12"
+     id="text106"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan106">Robustness and Maintainability</tspan></text>
+  <text
+     x="522.76001"
+     y="378.28"
+     id="text108"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan107">Low</tspan><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan108">Cost</tspan></text>
+  <text
+     x="450.39999"
+     y="652.59998"
+     id="text110"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan109">Delivery Speed</tspan><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan110">(10 = soonest)</tspan></text>
+  <text
+     x="77.080002"
+     y="651.88"
+     id="text112"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan111">Provability</tspan><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan112">(Testability &amp; Documentation)</tspan></text>
+  <text
+     x="20.200001"
+     y="368.20001"
+     id="text114"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan113">User</tspan><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan114">Friendliness</tspan></text>
+  <text
+     x="140.8"
+     y="90.571404"
+     id="text115"><tspan
+       font-family="Arial"
+       font-size="24px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan115">Star of User Needs (SUN) Diagram</tspan></text>
+  <text
+     x="63.657101"
+     y="724.11432"
+     id="text116"><tspan
+       font-family="Arial"
+       font-size="24px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan116">Of a potential 50 points, the user may have 25. Have the user select the values along each axis.</tspan></text>
+  <text
+     x="518.28571"
+     y="764.45709"
+     id="text118"><tspan
+       font-family="Arial"
+       font-size="6px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan117">Copyright Patrick Stingley</tspan><tspan
+       font-family="Arial"
+       font-size="6px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan118">Sept. 19, 2005</tspan></text>
+  <path
+     d="m 300.24,343.44 h 16.2"
+     style="fill:none;stroke:#000000;stroke-width:0.24;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none"
+     id="path118" />
+  <text
+     x="209.2"
+     y="356.32001"
+     id="text120"><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan119">Initial</tspan><tspan
+       font-family="Arial"
+       font-size="8px"
+       fill="#000000"
+       fill-opacity="1"
+       stroke-opacity="1"
+       id="tspan120">values</tspan></text>
+</svg>

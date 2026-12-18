@@ -1,0 +1,383 @@
+OpenSpec
+
+Install Node.js from Internet
+(node-v24.21.0-x64.msi)
+
+Git clone the repository 
+(https://github.com/Fission-AI/openspec)
+
+Go into directory 
+Follow the README.md
+npm install -g @fission-ai/openspec@latest
+
+Verify installation
+openspec --version
+
+
+Navigate to your project directory and initialize:
+cd your-project
+openspec init
+
+Go in to VSCode
+Close Folder 
+File -> Close Folder
+
+Open a new project folder
+Navigate to where you want it to be
+right click on the name at the top and the folder icon will appear.
+Name it OpenSpec-TicTacToe
+Right click on OpenSpec-TicTacToe
+Open in Integrated Terminal
+To the upper right click the down arrow and select Commmand Prompt
+Then in the terminal test the openspec installation:
+openspec --version
+
+Go into the folder:
+In the terminal at the bottom, type:
+cd "OpenSpec-TicTacToe"
+
+Initialize OpenSpec
+openspec init
+
+The next step is the worst part of openspec.
+Hit enter and you will see a list of coding tools.
+My down arrows didn't work, using the old j command from vi didn't work.  type claude and the search capability will focus on Claude Code.
+<Space> to select it
+Enter to confirm and move on.
+
+OpenSpec's workflow is:
+Propose -> Review -> Apply -> Archive
+
+In the Claude Code chat box, type this:
+/opsx:propose Build a two-player terminal Tic-Tac-Toe game in Python.
+
+Requirements:
+- 3x3 board
+- Two human players, X and O
+- X goes first
+- Squares are numbered 1 through 9
+- Reject invalid input
+- Reject moves into occupied squares
+- Detect wins across rows, columns, and diagonals
+- Detect a draw
+- Ask whether the players want to play again
+- Allow q to quit
+- Include automated tests
+- Include a README with instructions for running the game
+
+"Run pwsh command?"
+Click Allow
+Allow
+Allow
+...
+Allow
+Allow
+Until it finally says: "Created 1 todo"
+
+In the Claude Code chat box, reply either with the number:
+1
+
+or with the text:
+Initialize OpenSpec in this directory and then create the proposal.
+
+This time I’d click Skip.
+Claude is trying to use:
+npx openspec init
+
+and VS Code is correctly warning that npx may pull code from the network. You already have OpenSpec installed globally, so there’s no reason to do that.
+Use the cmd terminal at the bottom, where you’re already inside:
+...\OpenSpec-TicTacToe>
+
+and type:
+openspec init
+
+Then press Enter.
+When it asks which tool to configure, select Claude Code with:
+search for Claude → Space → Enter
+Once initialization finishes, go back to the Claude Code chat and tell it:
+OpenSpec is now initialized in OpenSpec-TicTacToe. Continue creating the Tic-Tac-Toe proposal.
+
+That avoids the npx detour entirely.
+
+For the pending call npx openspec init permission above it, click Skip again. You already initialized OpenSpec manually, so Claude does not need to run npx openspec init.
+So the next two actions are:
+1. Click Skip on the pending npx openspec init
+2. Press Enter to send your message to Claude
+
+Skip this one too.
+Claude is still trying to work around PowerShell by invoking OpenSpec through npm exec, which is unnecessary because OpenSpec is already installed on your machine.
+After clicking Skip, send Claude this:
+Do not use npx, npm exec, or PowerShell to run OpenSpec.
+
+OpenSpec is already installed globally. On Windows, use the installed command wrapper:
+
+C:\Users\cover\AppData\Roaming\npm\openspec.cmd
+
+Run it through cmd.exe from this project directory:
+
+C:\Users\cover\Education\KSU\CIS 890 - System Specification\OpenSpec-TicTacToe
+
+Continue creating the Tic-Tac-Toe OpenSpec proposal.
+
+That should break us out of this loop.
+The key issue is that Windows has two wrappers for the installed OpenSpec command:
+openspec.ps1    ← PowerShell is blocking this
+openspec.cmd    ← this is the one we want Claude to use
+
+Your installation is fine. We just need Claude Code to stop trying increasingly elaborate ways to invoke the blocked .ps1 version.
+
+Allow
+Allow
+Allow
+Allow
+Allow
+Allow
+Allow
+Allow
+
+When it says Completed: Create all artifacts for the proposal.  Stop
+
+Expand all of the artifacts in the upper left to see what it built out.
+
+1. build-terminal-tictactoe-game
+2. Open each of those files one at a time by highlighting them.  They will open in the center panel.
+
+Open them in this order:
+proposal.md   → Why are we doing this?
+spec.md       → What must the system do?
+design.md     → How will it be structured?
+tasks.md      → What work must be completed?
+
+That gives you a very clean teaching sequence:
+idea → proposal → specification → design → implementation tasks → code
+
+Click Keep
+
+In the Claude Code chat box enter:
+/opsx:apply
+
+This will actually build the Tic-Tac-Toe program
+
+Allow
+Allow
+Allow
+Allow
+Allow in this session - This means Claude has moved to the implementation phase of this session.
+Allow in this session
+Allow
+Skip - installing pytest 
+
+Tell Claude:
+Use the Python interpreter in this project's virtual environment:
+
+C:\Users\cover\Education\KSU\CIS 890 - System Specification\OpenSpec-TicTacToe\.venv\Scripts\python.exe
+
+Install pytest into that virtual environment and run the tests from there.
+
+
+Allow
+Allow
+Allow
+Allow
+Allow
+Allow
+Allow
+It should say: The Tic-Tac-Toe game is production-ready!
+
+Run the game:
+python tictactoe.py
+
+The formatting is incorrect!
+ 1  |  2  |  3 
+-----------
+ 4  |  5  |  6 
+-----------
+ 7  |  8  |  9 
+
+All that testing and all those Allows and the simplest thing didn't work.
+
+Paste this in the Claude Code text box:
+The Tic-Tac-Toe board formatting is incorrect.
+
+The cell contents and separator lines do not align. Use a consistent fixed-width 3x3 board.
+
+Display the board exactly like this:
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+
+When X and O are placed, preserve exactly the same spacing and alignment, for example:
+
+ X | 2 | O
+---+---+---
+ 4 | X | 6
+---+---+---
+ O | 8 | X
+
+Update the specification, implementation, and tests as necessary. Do not archive the change yet.
+
+Allow
+Allow
+Allow
+Allow
+
+Click Allow for Claude’s display check. Then, in the terminal:
+1. Type:q
+   
+   to quit the old game.
+2. Restart it with:python tictactoe.py
+Only the newly started game will show the revised board format.
+
+It's still messed up.  now the +s are in the wrong place
+
+Tell Claude this:
+The board is still misaligned. The separator lines must line up exactly under the vertical bars.
+
+Use this exact format:
+
+1 | 2 | 3
+--+---+--
+4 | 5 | 6
+--+---+--
+7 | 8 | 9
+
+Do not add extra leading spaces around the cell values.
+
+When X and O are placed, preserve the same widths, for example:
+
+X | 2 | O
+--+---+--
+4 | X | 6
+--+---+--
+O | 8 | X
+
+Update display_board(), the specification, README examples, and tests so they all use this exact format.
+Do not archive yet.
+
+Allow
+
+Notice something important: the terminal is still showing the old board instance:
+1 | 2 | 3
+--+--+--
+4 | 5 | 6
+--+--+--
+7 | 8 | 9
+
+So even after the tests pass, you still need to quit and restart the game to see the newest formatting.
+
+q to quit
+reatart it: python tictactoe.py
+
+Now, it's correct.
+keep
+
+1. Archive the completed OpenSpec change by typing this in the Claude Code chat box:
+/opsx:archive
+
+Allow
+Allow
+Allow
+Allow
+Allow
+Allow
+Allow
+Allow in this Session
+Allow
+Allow
+
+Post to GitHub
+In the terminal at the bottom of VS Code, you’re already here:
+C:\Users\cover\Education\KSU\CIS 890 - System Specification\OpenSpec-TicTacToe>
+
+First create a .gitignore so we do not upload the virtual environment or Python junk. 
+
+In the Explorer, right-click OpenSpec-TicTacToe → New File → name it:
+.gitignore
+
+Put this in it:
+.venv/
+__pycache__/
+*.pyc
+
+Then in the terminal run:
+git init
+git add .
+git status
+
+At that point, git status should show the OpenSpec files, tictactoe.py, test_tictactoe.py, README.md, etc., but not .venv.
+Then commit everything:
+git commit -m "Build Tic-Tac-Toe with OpenSpec"
+
+Next, create the repository on GitHub. Go to GitHub → New repository and name it something like:
+openspec-tictactoe
+
+Make it Public or Private, whichever you want. Do not add a README, .gitignore, or license on GitHub, because your local project already contains files.
+After GitHub creates the empty repo, it will show commands similar to these:
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/openspec-tictactoe.git
+git push -u origin main
+
+Run those in the VS Code terminal.
+Then GitHub should contain the whole useful project:
+openspec-tictactoe
+├── .claude
+├── openspec
+│   ├── changes
+│   │   └── archive
+│   └── specs
+├── .gitignore
+├── README.md
+├── test_tictactoe.py
+└── tictactoe.py
+
+That means you’ll preserve not only the finished game, but also the OpenSpec specification history,
+
+Now rename the branch to main:
+git branch -M main
+
+Click the source control icon on the left side of VSCode
+
+File → Open Folder…
+Select the folder where you have been working.
+in my case it was:
+C:\Users\cover\Education\KSU\CIS 890 - System Specification\OpenSpec-TicTacToe
+Click the Select Folder button
+
+Click the source control icon on the left side again
+Click the Publish Branch button
+Allow
+Choose your account
+
+For the prompt at the bottom asking whether VS Code should periodically run git fetch, I’d click Yes. That lets VS Code quietly check GitHub for changes made elsewhere.
+From now on, your normal maintenance workflow in VS Code is:
+Edit files
+→ Source Control shows changes
+→ enter a commit message
+→ Commit
+→ Sync Changes
+
+That will keep the GitHub copy updated.
+You can also click Open on GitHub now if you want to verify the repository in the browser.
+
+To see the repository, in the terminal, 
+enter: git remote get-url origin
+
+This will show the URL of the repo.
+
+Copy it and paste it into your browser and you should see it.
+
+
+
+
+
+
+
+
+
+
+
+
+
