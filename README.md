@@ -47,3 +47,8 @@ A specification-centered course for systems analysts and engineers, connecting r
 - [cis771_breadth_alignment_template.md](rubrics/cis771_breadth_alignment_template.md)
 
 This repository is a selected public course package. Historical drafts, private advising materials, third-party course snapshots, and government-specific ancillary examples are not included.
+
+## Proposed targeted formal-assurance exercises
+
+- [Criteria 3 and 4 gap analysis](rubrics/criteria_3_4_gap_analysis_2026_12_18.md)
+- [Supplemental Alloy and Lean lab materials](assignments/machine_problems/formal_assurance/README.md) (proposed; verification runs and instructor acceptance pending)
