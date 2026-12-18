@@ -8,7 +8,7 @@
 
 Use a multi-role agentic workflow to develop, review, refine and maintain software specifications and acceptance evidence. The instructor demonstrates BMAD by developing a real-time visualizer of agent roles, messages and workflow activity. The course emphasis is specification quality and evidence, not manual implementation.
 
-By the end of the session, students should be able to:
+By the end of the session, students should be able to (companion synthesis; the slides state no outcomes):
 
 - Explain why distinct stakeholder, architecture, security, implementation, QA and configuration-management perspectives improve specification review.
 - Trace requirements through role-owned artifacts, controlled handoffs, verification and release decisions.
@@ -24,7 +24,7 @@ The instructor's visualizer demonstration makes role interactions, messages and 
 
 ## Slides 6–10 — Starting BMAD, roles, orchestration and Party Mode
 
-- Inspect the installed team's capabilities (the demonstration uses `WT`).
+- Slide 6 starts BMAD by typing `WT`, which runs BMAD's change walkthrough. The screenshot shows an instructor demonstration on Tic-Tac-Toe: a specification (`SPEC.md`), a build whose review pass found and fixed eight issues, 19 reported passing unit tests and one deferred item (the game-flow tests check result strings, not the board printed mid-game or whose turn it is). The deferred item is a useful example of tests that do not yet cover the specification.
 - Identify roles missing from a development-only team, especially project management, security and configuration management.
 - Follow artifacts from one role to the next. Outputs should be persistent, identifiable and suitable for review.
 - Distinguish role-based orchestration from concurrency: multiple personas can operate in one session; separate processes or sessions are not implied by the number of roles.
@@ -59,6 +59,18 @@ The configured release workflow requires Frank's security sign-off, Olivia's fun
 ## Slides 24–25 — Tuning agent instructions
 
 The visualizer case exposes how role-specific heuristics can steer outcomes. Eve initially selected SQLite; the instructor reports unnecessary overhead for the use case and revised her instructions to choose technology by fitness to need, rather than by popularity, age or apparent simplicity. Dave was directed to use screen space effectively. Judy was given discretion to select suitable verification tools instead of requiring all available tools.
+
+Slide 25 shows an illustrative, risk-based verification strategy:
+
+| Check | When it runs |
+| --- | --- |
+| Ruff and static analysis | Every code change |
+| pytest and cargo test | Every change or commit |
+| Integration and acceptance tests | Commits and pull requests |
+| Alloy, TLA+ and TLC | Relevant specification or model changes |
+| Lean and formal proofs | Critical proof obligations or affected changes |
+
+The chart's bar lengths represent how often each check runs, not measured cost, effectiveness or mathematical rigor.
 
 Treat these as case-study observations and design choices: require evidence for any performance claim and revisit choices if requirements change. Preserve the separation between authorized objectives and an agent's discretion over how to meet them.
 
@@ -105,15 +117,21 @@ Screenshots and visual demonstrations are retained in the source presentation; t
 
 The instructor demonstrates using GitHub issues and notifications to solicit human decisions, record approved changes and keep the specification synchronized. In a real workflow, identify the actual GitHub account used for assignment, keep credentials and permissions separate, and retain the issue and decision history as configuration-management evidence.
 
-The final slide requests a semester-project progress report and discussion of remaining problems. The visualizer dashboard is intended for the advanced student container as part of the demonstration; the presentation is not independently verified evidence of every container feature.
+The final slide requests a semester-project progress report and discussion of remaining problems. The visualizer dashboard is intended for the student container; the presentation is not independently verified evidence of every container feature.
 
-### Semester project and assessed evidence
+## From the syllabus, not presented in this deck
+
+The requirements in this section come from the [canonical syllabus](../../admin/syllabus/CIS_890_Software_Specification_Syllabus_Final_2026_12_18.docx) and the Class 14 assignment. Slide 38 asks only for progress and questions.
+
+### Semester project
 
 The Class 14 assignment is the specification of an agentic research assistant. The canonical syllabus assesses using OpenSpec or BMAD to specify, build and test an agentic research assistant. Students should demonstrate the working system, explain the specification, and describe the verification methods chosen, reasons for selection, and results. Keep the specification as the primary artifact; an agent-assisted build checks its usefulness and precision.
 
+### Week 15 exercise, review and defense
+
 The syllabus separately lists a Class 15 exercise to load and test BMAD and try its workflow on Tic-Tac-Toe. The Visualizer is the instructor's demonstration; it does not replace the student's exercise or the integrated toolkit requirements.
 
-For Week 15 independent review and individual defense, retain a final versioned toolkit, independent review, replayable evidence, an interpreted counterexample, an implementation nonconformance case, and an individual language/reasoning defense. Defend an accept/revise/reject decision and explain the scope of relational, temporal, contract, acceptance and proof evidence. A functioning demonstration alone is insufficient.
+For Week 15 independent review and individual defense, the syllabus requires students to retain a final versioned toolkit, independent review, replayable evidence, an interpreted counterexample, an implementation nonconformance case, and an individual language/reasoning defense. Defend an accept/revise/reject decision and explain the scope of relational, temporal, contract, acceptance and proof evidence. A functioning demonstration alone is insufficient.
 
 ## Sources within this repository
 
@@ -123,4 +141,4 @@ For Week 15 independent review and individual defense, retain a final versioned 
 
 ## Editorial note
 
-This is a companion and synthesis of the final 38-slide presentation and syllabus, not a verbatim transcript. Slide 38's heading in the presentation reads Class 14 although it is part of Class 15; the companion uses Class 15. Slides 24–25 contain repeated configuration-manager presenter notes that do not describe their visible agent-tuning content and are not repeated here.
+This is a companion and synthesis of the final 38-slide presentation and syllabus, not a verbatim transcript. Slides 24–25 contain repeated configuration-manager presenter notes that do not describe their visible agent-tuning content and are not repeated here.
