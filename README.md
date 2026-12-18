@@ -30,8 +30,8 @@ A specification-centered course for systems analysts and engineers, connecting r
 | 11 | [CIS_890_Class_11_Model_Code_Acceptance_Rust_11_18_2026.pptx](slides/class_11/CIS_890_Class_11_Model_Code_Acceptance_Rust_11_18_2026.pptx) | [CIS_890_Class_11_Expanded_Instructor_Notes_11_18_2026.docx](lectures/class_11/CIS_890_Class_11_Expanded_Instructor_Notes_11_18_2026.docx)<br>[CIS_890_Class_11_Instructor_Notes_11_18_2026.docx](lectures/class_11/CIS_890_Class_11_Instructor_Notes_11_18_2026.docx) |
 | 12 | [CIS_890_Class_12.pptx](slides/class_12/CIS_890_Class_12.pptx) | [CIS_890_Class_12_Expanded_Instructor_Notes.docx](lectures/class_12/CIS_890_Class_12_Expanded_Instructor_Notes.docx)<br>[rsa_big_o_demo.py](assignments/machine_problems/class_12/rsa_big_o_demo.py)<br>[CIS_890_Class_12_Instructor_Notes.docx](lectures/class_12/CIS_890_Class_12_Instructor_Notes.docx) |
 | 13 | [CIS_890_Class_13.pptx](slides/class_13/CIS_890_Class_13.pptx) | [CIS_890_Class_13_Expanded_Instructor_Notes.docx](lectures/class_13/CIS_890_Class_13_Expanded_Instructor_Notes.docx)<br>[CIS_890_Class_13_Instructor_Notes.docx](lectures/class_13/CIS_890_Class_13_Instructor_Notes.docx) |
-| 14 | [CIS_890_Class - 14b.pptx](slides/class_14/CIS_890_Class%20-%2014b.pptx)<br>Class 14 final deck pending transfer | [CIS_890_Class_14_Expanded_Instructor_Notes.docx](lectures/class_14/CIS_890_Class_14_Expanded_Instructor_Notes.docx)<br>[lecture_14_specifying_agentic_ai.md](lectures/class_14/lecture_14_specifying_agentic_ai.md)<br>[CIS_890_Class_14_Instructor_Notes.docx](lectures/class_14/CIS_890_Class_14_Instructor_Notes.docx)<br>[spec.md](assignments/machine_problems/class_14/spec.md)<br>[CodeFlow_Universal.docx](assignments/machine_problems/class_14/CodeFlow_Universal.docx) |
-| 15 | Pending transfer | — |
+| 14 | [CIS_890_Class - 14b.pptx](slides/class_14/CIS_890_Class%20-%2014b.pptx)<br>[CIS_890_Class - 14_final.pptx](slides/class_14/CIS_890_Class%20-%2014_final.pptx) | [CIS_890_Class_14_Expanded_Instructor_Notes.docx](lectures/class_14/CIS_890_Class_14_Expanded_Instructor_Notes.docx)<br>[lecture_14_specifying_agentic_ai.md](lectures/class_14/lecture_14_specifying_agentic_ai.md)<br>[CIS_890_Class_14_Instructor_Notes.docx](lectures/class_14/CIS_890_Class_14_Instructor_Notes.docx)<br>[spec.md](assignments/machine_problems/class_14/spec.md)<br>[CodeFlow_Universal.docx](assignments/machine_problems/class_14/CodeFlow_Universal.docx) |
+| 15 | [CIS_890_Class - 15 Final.pptx](slides/class_15/CIS_890_Class%20-%2015%20Final.pptx) | — |
 
 ## Software Factory
 
@@ -46,4 +46,4 @@ A specification-centered course for systems analysts and engineers, connecting r
 - [agentic_systems_alignment_evaluation_2026_12_09.md](rubrics/agentic_systems_alignment_evaluation_2026_12_09.md)
 - [cis771_breadth_alignment_template.md](rubrics/cis771_breadth_alignment_template.md)
 
-This repository is a selected public course package. Historical drafts, private advising materials, third-party course snapshots, and government-specific ancillary examples are not included. Files still awaiting transfer or verification are not represented as complete.
+This repository is a selected public course package. Historical drafts, private advising materials, third-party course snapshots, and government-specific ancillary examples are not included.
