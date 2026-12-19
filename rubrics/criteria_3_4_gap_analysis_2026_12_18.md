@@ -18,7 +18,7 @@
 | Class 7, slide 31 | Submit a controlled specification change, a local API contract and a small OpenAPI comparison. |
 | Class 7, slide 32 | Identify two interacting components and specify their assumptions, guarantees and interaction. |
 | Class 8, slide 29 | Express those contracts in Alloy, check compatibility, introduce an incompatibility, rerun, and explain the counterexample. |
-| Class 13, slide 25 | Specify a square-counting algorithm, express it in Lean, prove the loop invariant, termination and correctness, run Lean, and explain the results. |
+| Class 13, slide 23 (slide 25 in the evaluated deck) | Specify a square-counting algorithm, express it in Lean, prove the loop invariant, termination and correctness, run Lean, and explain the results. |
 
 ## Criterion 3 — Architectural contract specification
 
@@ -41,15 +41,15 @@
 
 ### Addressed
 
-- **A required loop-invariant proof, termination proof and correctness proof** (Class 13, slide 25). The first version of this analysis described the required Lean work as an occupied-square theorem without invariant or termination.
-- **Instructor support for that homework.** The Class 13 notes now cover slide 25. This was added after the evaluated commit.
+- **A required loop-invariant proof, termination proof and correctness proof** (Class 13, slide 23). The first version of this analysis described the required Lean work as an occupied-square theorem without invariant or termination.
+- **Instructor support for that homework.** The Class 13 notes now cover slide 23. This was added after the evaluated commit.
 
 ### Residual limitations
 
 - One small algorithm, with proofs written by AI.
 - Little classroom instruction on induction, invariants or decreasing measures. The updated notes give instructor guidance; the slides themselves teach none before the assignment.
 - **No correspondence argument** between the Lean definition and the Python or Rust game. The Lean proof verifies the Lean model only.
-- The syllabus Week 13 entry also lists a rejected faulty proof and a requirement-to-proof link. Slide 25 asks for neither.
+- The syllabus Week 13 entry also lists a rejected faulty proof and a requirement-to-proof link. Slide 23 asks for neither.
 - No proofs about several methods, general data structures or rewriting systems. No Logika-like framework, consistent with the syllabus.
 - Class 12 has no homework slide for the Deal contract work listed in the syllabus.
 
